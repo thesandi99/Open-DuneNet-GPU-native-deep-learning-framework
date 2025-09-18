@@ -137,7 +137,7 @@ my-agi-project/
 │   └── evaluate.py        # A script to test a trained model
 │
 ├── saved_models/
-│   └── .gitkeep           # A placeholder to keep the directory in version control
+│   └── .gitkeep          
 │
 ├── .gitignore
 ├── README.md
